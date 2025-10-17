@@ -2,3 +2,6 @@ assets
 *.html
 *.bak
 *.org
+.pio
+.vscode
+compile_commands.json

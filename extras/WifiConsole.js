@@ -1,16 +1,16 @@
 /**
  * /store/scripts/lib/WifiConsole.js
- * 
+ *
  * Module plugin: WifiConsole backend
- * 
+ *
  * Version 1.1   Michael Balzer <dexter@dexters-web.de>
- * 
+ *
  * Enable:
  *  - install at above path
  *  - add to /store/scripts/ovmsmain.js:
  *        wificon = require("lib/WifiConsole");
  *  - script reload
- * 
+ *
  * API:
  *  - wificon.info()          …output button config & current profile
  *  - wificon.load(profile)   …load profile and output result
